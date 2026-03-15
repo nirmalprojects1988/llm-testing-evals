@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+
+description: "Dataset-driven QA evaluation for SauceDemo test case generation"
+
+prompts:
+  - |
+    Generate 2 short software test scenarios for the SauceDemo feature:
+
+    {{feature}}
+
+    Format:
+    Scenario:
+    Expected:
+
+providers:
+  - id: google:gemini-2.5-flash
+
+tests: saucedemo_tests.csv
+
+assert:
+  - type: icontains
+    value: "{{expected_keyword}}"

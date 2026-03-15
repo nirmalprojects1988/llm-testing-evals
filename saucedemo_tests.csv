@@ -1,0 +1,6 @@
+feature,expected_keyword
+login with valid credentials,login
+add product to cart,cart
+remove product from cart,remove
+complete checkout process,checkout
+logout from application,logout
